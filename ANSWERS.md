@@ -77,3 +77,33 @@ Actual Output:
 Woof
 ```
 Right matches with the terminal 
+
+## A1
+Why can’t we multiply all 350 units by Rs 4.50?
+
+ANS: The units are charged at different rates depending on their slab, so multiplying all 350 by Rs 4.50 would overcharge the first 200 units.
+
+How does the code avoid charging the same unit twice?
+
+ANS: Each condition calculates only the units in the current slab and adds the charges from earlier slabs once.
+
+Output:
+```
+80 units -> Rs 0.0
+150 units -> Rs 112.5
+350 units -> Rs 900.0
+500 units -> Rs 1725.0
+-20 units -> Invalid reading
+```
+
+## A2
+## A2
+Why might a classmate’s program print Average: 66.00?
+They may have divided two integers first, which gives 66 then stored that result as a double. Casting one value to double before dividing keeps the fractional part.
+
+Does the second-highest logic work for {91, 91, 60}?
+Yes. I treat second-highest as the second distinct value, so the answer is 60.
+
+Why does the reverse loop stop at the middle?
+Each swap puts two values in their reversed positions. After reaching the middle, the array is fully reversed; continuing would swap those pairs back.
+
