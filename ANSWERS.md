@@ -71,3 +71,9 @@ Prediction: Doesnt Compile
 Code will not compile because a.fetech() fails as a is an object of Animal and it doesnt has any fetch method, If that line is removed, a.sound() prints Woof.
 
 To call fetch() safely, we should check whether a refers to a Dog, then only we can call the method:
+
+Actual Output:
+```
+Woof
+```
+Right matches with the terminal 
