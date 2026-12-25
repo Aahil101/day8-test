@@ -107,3 +107,30 @@ Yes. I treat second-highest as the second distinct value, so the answer is 60.
 Why does the reverse loop stop at the middle?
 Each swap puts two values in their reversed positions. After reaching the middle, the array is fully reversed; continuing would swap those pairs back.
 
+## Part 3 
+
+Why does Customer have no setter for phone?
+Changing a phone number after booking could make the booking record point to the wrong customer details.
+
+Why does ticketsFor count Asha’s two tickets when they use different Customer objects?
+It uses equals(), which compares customers by phone number. Using == would compare object identity and wouldn’t count the different object.
+
+Why should equals() and hashCode() be overridden together?
+HashSet uses hashCode() to find a bucket and equals() to check for a match. Equal customers need matching hash codes to behave correctly in a HashSet.
+
+Why is Ticket abstract?
+A generic Ticket has no specific type or price. The subclasses provide those details.
+
+Why is SeatAlreadyBookedException checked while InvalidSeatException is unchecked?
+A taken seat is a booking outcome the caller can handle. An invalid seat number programming error.
+
+If regular tickets rise to Rs 180, how many classes need changes?
+Change RegularTicket’s price. StudentTicket calls super.price(), so its discounted price updates automatically.
+
+## PART 4
+
+Why did we use a branch instead of working directly on main?
+A branch lets a team develop and review changes separately while keeping main stable.
+
+How many commits are on my branch, and which are also on main?
+My branch has 6 commits
